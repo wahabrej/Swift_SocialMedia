@@ -1,9 +1,3 @@
-//
-//  swift_uiApp.swift
-//  swift-ui
-//
-//  Created by Mohammad Wahab on 6/7/26.
-//
 
 import SwiftUI
 
